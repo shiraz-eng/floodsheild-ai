@@ -1,0 +1,2 @@
+# Remediation report
+Fixed: SEC-FE-01 (CSP/HSTS), SEC-FE-02 (bounded banner text), SEC-AI-02 (per-user AI budget), SEC-DB-01 (migration 0010, applied to floodshield-dev). Each has a regression test (see register). Open: SEC-SEC-01 (rotate credentials: yours), SEC-AUTH-01 (deployment/limiter), SEC-PROC-01. No security test was disabled or weakened; one approved remote migration (0010) was applied; no credential rotation, deployment or paid provisioning was performed.

@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--color-fs-bg);
+  color: var(--color-fs-text);
+}

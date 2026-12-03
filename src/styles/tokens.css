@@ -1,0 +1,46 @@
+/* Prototype design tokens. Source of truth: design/tokens/tokens.json (tests/unit/contrast.test.ts keeps them in sync). */
+@theme {
+  --color-fs-navy: #0b2942;
+  --color-fs-sidebar: #102d47;
+  --color-fs-sidebar-active: #1e4d78;
+  --color-fs-sidebar-text: #cbd5e1;
+  --color-fs-action: #1764b0;
+  --color-fs-action-hover: #124f8c;
+  --color-fs-bg: #f6f8fa;
+  --color-fs-surface: #ffffff;
+  --color-fs-text: #0f172a;
+  --color-fs-muted: #5b6b80;
+  --color-fs-border: #e2e8f0;
+  --color-fs-input: #64748b;
+  --color-fs-critical: #b91c1c;
+  --color-fs-critical-bg: #fef2f2;
+  --color-fs-warning: #b45309;
+  --color-fs-warning-bg: #fffbeb;
+  --color-fs-success: #15803d;
+  --color-fs-success-bg: #f0fdf4;
+  --color-fs-info: #0369a1;
+  --color-fs-info-bg: #f0f9ff;
+  --radius-fs-sm: 4px;
+  --radius-fs-md: 6px;
+  --radius-fs-lg: 8px;
+}
+
+.fs-app {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  background: var(--color-fs-bg);
+  color: var(--color-fs-text);
+}
+/* Grid children may shrink below their content width so wide tables scroll inside their own container (no page overflow). */
+.fs-app .grid > * {
+  min-width: 0;
+}
+.fs-app :focus-visible {
+  outline: 2px solid var(--color-fs-action);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fs-app * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

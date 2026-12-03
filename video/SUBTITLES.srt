@@ -1,0 +1,251 @@
+1
+00:00:00,300 --> 00:00:04,547
+When floods strike, every second matters.
+
+2
+00:00:04,597 --> 00:00:11,044
+But effective disaster management needs more than information.
+
+3
+00:00:11,094 --> 00:00:13,350
+It needs coordination.
+
+4
+00:00:14,300 --> 00:00:18,803
+In Pakistan, official sources report twenty million people affected in
+
+5
+00:00:18,853 --> 00:00:21,079
+2010, thirty three million in 2022,
+
+6
+00:00:21,129 --> 00:00:23,681
+and over six point nine million in 2025.
+
+7
+00:00:23,731 --> 00:00:28,104
+The 2022 assessment separates fourteen point nine billion dollars of
+
+8
+00:00:28,154 --> 00:00:30,965
+damage, fifteen point two billion of losses,
+
+9
+00:00:31,015 --> 00:00:34,217
+and sixteen point three billion of recovery needs.
+
+10
+00:00:34,267 --> 00:00:37,535
+None of these numbers tells a rescue team who needs
+
+11
+00:00:37,585 --> 00:00:38,250
+help first.
+
+12
+00:00:40,300 --> 00:00:44,897
+Forecasting, satellite mapping and alerting tools already exist.
+
+13
+00:00:44,947 --> 00:00:47,947
+In the sources we read, we did not find an
+
+14
+00:00:47,997 --> 00:00:52,085
+integrated workflow from a citizen request to a verified,
+
+15
+00:00:52,135 --> 00:00:56,950
+human authorized response. That is the gap FloodShield AI explores.
+
+16
+00:00:58,300 --> 00:01:02,481
+FloodShield AI. A prototype that connects citizens,
+
+17
+00:01:02,531 --> 00:01:08,289
+government, responders and donors. Pakistan is our demonstration case,
+
+18
+00:01:08,339 --> 00:01:09,450
+not our limit.
+
+19
+00:01:10,300 --> 00:01:14,845
+Every portal shares one real geographic basemap,
+
+20
+00:01:14,895 --> 00:01:20,110
+with boundaries from OCHA and the World Food Programme.
+
+21
+00:01:20,160 --> 00:01:25,087
+Search for a place, filter by province and district,
+
+22
+00:01:25,137 --> 00:01:27,863
+and switch layers on and off.
+
+23
+00:01:27,913 --> 00:01:31,979
+The flood zones and shelters are synthetic,
+
+24
+00:01:32,029 --> 00:01:36,861
+and each is labelled simulated. A marker is never a
+
+25
+00:01:36,911 --> 00:01:39,350
+guarantee of availability.
+
+26
+00:01:40,300 --> 00:01:43,473
+It starts with an official warning.
+
+27
+00:01:43,523 --> 00:01:47,155
+An authorized government user drafts it,
+
+28
+00:01:47,205 --> 00:01:51,483
+confirms their authorization, and publishes it.
+
+29
+00:01:51,533 --> 00:01:55,074
+The citizen sees it in the alerts list,
+
+30
+00:01:55,124 --> 00:02:00,966
+labelled official and kept apart from guidance and user reports.
+
+31
+00:02:01,016 --> 00:02:05,662
+When help is needed, the citizen submits a request,
+
+32
+00:02:05,712 --> 00:02:10,450
+shown as received only after the server confirms it.
+
+33
+00:02:27,000 --> 00:02:32,822
+Verified shelters are listed too, and one whose occupancy update
+
+34
+00:02:32,872 --> 00:02:35,850
+is out of date is clearly marked.
+
+35
+00:02:40,300 --> 00:02:46,775
+In the Government portal, authorized staff review that same request.
+
+36
+00:02:46,825 --> 00:02:51,381
+Verification is a human decision. Once verified,
+
+37
+00:02:51,431 --> 00:02:55,219
+the coordinator chooses a response team,
+
+38
+00:02:55,269 --> 00:03:02,896
+writes instructions, and must explicitly confirm authorization before assigning.
+
+39
+00:03:02,946 --> 00:03:06,350
+Nothing is dispatched automatically.
+
+40
+00:03:12,300 --> 00:03:16,874
+The rescue team sees only its own assignment.
+
+41
+00:03:16,924 --> 00:03:19,956
+It accepts, marks it en route,
+
+42
+00:03:20,006 --> 00:03:25,813
+and then completed. The status flows back to the request,
+
+43
+00:03:25,863 --> 00:03:30,950
+which is now resolved, and the citizen can see it.
+
+44
+00:03:32,300 --> 00:03:35,919
+A donor sees only verified, de-identified needs,
+
+45
+00:03:35,969 --> 00:03:39,206
+and pledges twenty cases of drinking water.
+
+46
+00:03:39,256 --> 00:03:42,264
+A pledge is a commitment, not a payment.
+
+47
+00:03:42,314 --> 00:03:46,850
+Delivered stays at zero until a responder confirms delivery.
+
+48
+00:03:48,300 --> 00:03:54,116
+The AI Flood Action Planner answers three questions: what is
+
+49
+00:03:54,166 --> 00:03:57,342
+happening, what should we do now,
+
+50
+00:03:57,392 --> 00:03:59,982
+and what should we do next.
+
+51
+00:04:00,032 --> 00:04:06,239
+Every suggestion cites evidence records, states its uncertainty,
+
+52
+00:04:06,289 --> 00:04:12,301
+and requires authorized human action. In this recording the AI
+
+53
+00:04:12,351 --> 00:04:18,460
+provider timed out, so a labelled rule-based fallback answered,
+
+54
+00:04:18,510 --> 00:04:21,491
+and the screen says so plainly.
+
+55
+00:04:21,541 --> 00:04:24,717
+It is advisory, never a forecast,
+
+56
+00:04:24,767 --> 00:04:27,650
+and it cannot dispatch anyone.
+
+57
+00:04:30,300 --> 00:04:33,074
+Built with Next.js, React, TypeScript and Supabase,
+
+58
+00:04:33,124 --> 00:04:36,673
+with row level security. Recorded results: two hundred forty unit
+
+59
+00:04:36,723 --> 00:04:40,051
+tests, one hundred four database tests and forty four browser
+
+60
+00:04:40,101 --> 00:04:43,373
+tests passed. A full security review and field pilots remain
+
+61
+00:04:43,423 --> 00:04:43,650
+open.
+
+62
+00:04:45,300 --> 00:04:51,757
+One platform. Connected communities. Coordinated response.
+
+63
+00:04:51,807 --> 00:04:54,450
+A more resilient future.

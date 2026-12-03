@@ -1,0 +1,25 @@
+# Demo end-to-end test report (competition video run)
+
+Date: 2026-12-02/03. Environment: real-mode production build (`NEXT_PUBLIC_DEMO_MODE=false`, `next start -p 3200`) on localhost, against the **dev Supabase project** with synthetic data only (`pnpm seed:users`, `pnpm seed:scenario`). Browser: Playwright Chromium, 1920x1080. Driver: `video/scripts/record-demo.ts`; machine-readable results: `video/raw/results.json`; screenshots: `video/raw/evidence/`; recordings: `video/raw/*.webm`.
+Not run: ZAP/Semgrep/Gitleaks, tablet viewport, logout, Phase 10 QA. No `docs/QA_REPORT.md` or `docs/TEST_RESULTS.md` exists in the repo.
+
+| ID | Area | Result | Evidence / note |
+|---|---|---|---|
+| T01 | Public homepage | PASS | Renders in real mode (`01_homepage.webm`, `01-homepage.png`). Branding, nav links and responsive layout not individually asserted. |
+| T02 | Sign-in redirects | PASS | Signed-out `/citizen`, `/government`, `/rescue`, `/donor` redirect to `/login?next=...` (4 checks). Valid demo logins worked for all 4 roles. Logout: BLOCKED (not exercised). |
+| T03 | Government portal | PASS (core) | Command Center; alert draft → authorize → publish (after the fix below); request verification; authorized assignment. `/government/rescue` is still the prototype store (FAIL); shelters/relief/resources not exercised. |
+| T04 | Citizen portal | PASS (core) | Dashboard, help request with server acknowledgement, tracking, and (after migration 0011 was applied) shelter finder: lists verified shelter, marks "Update is out of date" instead of showing space as available. Location selection is an area dropdown plus free text (no map picker). |
+| T05 | NGO portal | PASS (core) | Sees only its own assignment; Accept, Mark en route, Mark completed worked. Field reporting, resources, distribution not exercised. |
+| T06 | Donor portal | PASS (core) | Verified need shown; pledge of 20 cases recorded; Pledged 20 / Delivered 0 shown separately. No payment. |
+| T07 | GIS map | PASS | After migration 0011 and synthetic coordinates: /government/map and /citizen/map in real mode show the OSM basemap + attribution, place search, province and district filters, boundary layer, layer toggles, shelter markers with tooltips, list view, reset. Zones/shelters are synthetic and labelled simulated. Dashboard map is prototype scenario data. |
+| T08 | AI Planner | PASS (fallback) | Three sections, evidence references, uncertainty "high", human-authorization flags present. The AI provider returned an error/timeout, so the labelled **rule-based fallback** answered; no live AI response was demonstrated. |
+| T09 | Responsive | PARTIAL | Mobile 390x844 dashboard and help form recorded; tablet BLOCKED. |
+| T10 | Security | PASS (route level) | 7 wrong-portal URL checks landed on `/account/denied`; citizen sees own requests. DB-level RLS is covered by `tests/db` (recorded in Phase 11); organization isolation visible in that an assignment to another NGO was not visible to the demo NGO. |
+
+## Defects found
+1. **Verify permission (fixed, authorized by user):** `ROLE_PERMISSIONS.government` lacked `help_request:review`, so the Verify action returned "You do not have permission". Added the permission in `src/lib/auth/permissions.ts` (one line); the database function still re-checks the role. Re-run: PASS. Regression: `pnpm test` unit/component tests pass; DB tests timed out in a heavily loaded run and must be re-run (see HANDOFF).
+2. **Migration 0011 was missing on the dev DB (resolved 2026-12-03):** the user applied it in the dashboard SQL editor; shelter finder and map workspace then worked. Shelters and zones had no positions, so `video/scripts/seed-demo-geography.mjs` set synthetic Sindh coordinates and polygons on the two seeded shelters and two zones (dev data only). **Open:** 0011 constrains `province_code`/`district_code` to `PKd{2}`/`PKd{4}`, but the bundled boundaries use codes like `PK7`/`PK723`, so those columns cannot store the real codes; they were left null.
+3. **`/government/alerts/new` crash (fixed 2026-12-03, user-authorized):** the server page passed a function child to the client `Field`. The form moved to a client component (`src/app/(portals)/government/alerts/new/alert-draft-form.tsx`, same fields; the server action is passed as a prop). Re-run: draft saved, authorize + Publish worked, the new alert (`SIMULATED: Flood warning for Zone North`) shows in `/citizen/alerts`. `pnpm typecheck`, lint, format OK; `tests/db` 111 passed (default 10 s hook timeout flaked on this loaded machine, passed with --hookTimeout=90000); unit/component 261 passed.
+4. **`/government/rescue` is prototype data in real mode.** Not changed; the real flow lives on the report detail page.
+5. **Dashboard map and warning card in real mode** (`/citizen`, `/government`) are the simulated prototype scenario, labelled simulated, not read from the database.
+6. Data side effects: the runs created several synthetic help requests, 2 assignments (one to Relief NGO Beta by a script mistake, invisible to the demo NGO) and 1 pledge in the dev DB.

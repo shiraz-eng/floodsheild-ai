@@ -1,0 +1,275 @@
+1
+00:00:00,300 --> 00:00:03,970
+In 2022, floods affected thirty-three million people in Pakistan,
+
+2
+00:00:04,020 --> 00:00:07,060
+according to the United Nations Development Programme.
+
+3
+00:00:07,110 --> 00:00:10,093
+In 2025, more than six point nine million people were
+
+4
+00:00:10,143 --> 00:00:12,554
+affected again. Flooding here is recurring,
+
+5
+00:00:12,604 --> 00:00:16,331
+and when it arrives, coordination decides how quickly help reaches
+
+6
+00:00:16,381 --> 00:00:16,731
+people.
+
+7
+00:00:18,300 --> 00:00:22,358
+The 2022 assessment counted more than fourteen point nine billion
+
+8
+00:00:22,408 --> 00:00:26,024
+dollars in damage, about fifteen point two billion in lost
+
+9
+00:00:26,074 --> 00:00:30,132
+economic output, and at least sixteen point three billion dollars
+
+10
+00:00:30,182 --> 00:00:34,430
+needed to recover and rebuild. Those are three different quantities.
+
+11
+00:00:34,480 --> 00:00:37,338
+And none of them tells a rescue team who needs
+
+12
+00:00:37,388 --> 00:00:38,286
+help right now.
+
+13
+00:00:45,300 --> 00:00:50,118
+Forecasts, satellite maps and humanitarian information services already exist.
+
+14
+00:00:50,168 --> 00:00:52,676
+In the sources we read, we did not find a
+
+15
+00:00:52,726 --> 00:00:55,797
+single workflow that connects a citizen's request,
+
+16
+00:00:55,847 --> 00:00:58,293
+an official warning, a verified shelter,
+
+17
+00:00:58,343 --> 00:01:02,037
+a rescue assignment and recovery, with AI kept separate from
+
+18
+00:01:02,087 --> 00:01:05,719
+official warnings. That is the gap FloodShield AI explores.
+
+19
+00:01:05,769 --> 00:01:08,590
+It is not a claim that nothing similar exists.
+
+20
+00:01:12,300 --> 00:01:16,530
+FloodShield AI is a prototype with four connected portals: citizens,
+
+21
+00:01:16,580 --> 00:01:19,363
+government, rescue and NGO teams, and donors.
+
+22
+00:01:19,413 --> 00:01:22,825
+It keeps three things visibly apart: official warnings,
+
+23
+00:01:22,875 --> 00:01:25,405
+AI guidance, and reports from the public.
+
+24
+00:01:25,455 --> 00:01:28,427
+Everything you will see is a simulated scenario,
+
+25
+00:01:28,477 --> 00:01:32,266
+built for demonstration. This is not a live emergency system,
+
+26
+00:01:32,316 --> 00:01:34,155
+and it has no live flood feed.
+
+27
+00:01:35,300 --> 00:01:40,063
+A citizen opens the dashboard. The official warning comes first,
+
+28
+00:01:40,113 --> 00:01:43,296
+in its own style, with its source and time.
+
+29
+00:01:43,346 --> 00:01:48,034
+Next, verified shelters show whether space is reported and when
+
+30
+00:01:48,084 --> 00:01:52,396
+the information was last updated. The citizen sends a help
+
+31
+00:01:52,446 --> 00:01:56,532
+request. It is shown as received only after delivery is
+
+32
+00:01:56,582 --> 00:02:00,442
+confirmed, never before. Offline support is planned,
+
+33
+00:02:00,492 --> 00:02:01,495
+but not built.
+
+34
+00:02:15,300 --> 00:02:19,253
+Government staff see active incidents, unverified reports,
+
+35
+00:02:19,303 --> 00:02:22,497
+assignments and operating shelters in one view.
+
+36
+00:02:22,547 --> 00:02:26,569
+The map uses real OpenStreetMap tiles and real province and
+
+37
+00:02:26,619 --> 00:02:29,606
+district boundaries from the United Nations.
+
+38
+00:02:29,656 --> 00:02:34,230
+The flood zones are synthetic, placed near Sindh for demonstration,
+
+39
+00:02:34,280 --> 00:02:36,922
+and labelled simulated on every screen.
+
+40
+00:02:36,972 --> 00:02:40,166
+Staff verify a report, then assign a responder.
+
+41
+00:02:40,216 --> 00:02:42,719
+Each step needs an authorised person,
+
+42
+00:02:42,769 --> 00:02:45,273
+and each is recorded in an audit log,
+
+43
+00:02:45,323 --> 00:02:48,034
+so decisions can be reviewed afterwards.
+
+44
+00:03:05,300 --> 00:03:09,192
+Rescue teams accept or decline assignments and report from the
+
+45
+00:03:09,242 --> 00:03:12,499
+field, and see request details only after accepting.
+
+46
+00:03:12,549 --> 00:03:15,105
+Donors see verified needs and can pledge,
+
+47
+00:03:15,155 --> 00:03:18,603
+with pledged and delivered quantities shown separately.
+
+48
+00:03:18,653 --> 00:03:21,845
+These workflows are built and tested on a database,
+
+49
+00:03:21,895 --> 00:03:24,452
+but we have not yet run them in a browser
+
+50
+00:03:24,502 --> 00:03:27,822
+against our development project, so we do not claim a
+
+51
+00:03:27,872 --> 00:03:28,840
+live deployment.
+
+52
+00:03:40,300 --> 00:03:44,665
+The AI Flood Action Planner answers three questions: what is
+
+53
+00:03:44,715 --> 00:03:47,093
+happening, what should we do now,
+
+54
+00:03:47,143 --> 00:03:50,773
+and what next. Every suggestion links to evidence,
+
+55
+00:03:50,823 --> 00:03:54,746
+shows its confidence, and carries a human review flag.
+
+56
+00:03:54,796 --> 00:03:58,941
+A panel states the uncertainty. If the AI is unavailable,
+
+57
+00:03:58,991 --> 00:04:02,252
+a rule-based fallback takes over and says so.
+
+58
+00:04:02,302 --> 00:04:06,373
+The planner cannot take actions, and it does not predict
+
+59
+00:04:06,423 --> 00:04:09,758
+floods. In our live test the model was not yet
+
+60
+00:04:09,808 --> 00:04:13,069
+reliable, so this demo uses simulated output.
+
+61
+00:04:22,300 --> 00:04:26,125
+In our December security audit, two hundred forty unit tests,
+
+62
+00:04:26,175 --> 00:04:30,445
+one hundred four database tests and forty-four browser tests passed,
+
+63
+00:04:30,495 --> 00:04:34,447
+with a clean dependency audit. Open items remain: key rotation,
+
+64
+00:04:34,497 --> 00:04:37,115
+further scanners, and a full quality pass.
+
+65
+00:04:37,165 --> 00:04:40,291
+This is a prototype audit, not a production claim.
+
+66
+00:04:42,300 --> 00:04:47,173
+Our design aligns with sustainable development goals eleven point five
+
+67
+00:04:47,223 --> 00:04:51,042
+and thirteen point one, but we claim no measured impact
+
+68
+00:04:51,092 --> 00:04:54,418
+and no partnership. Coordinate. Verify. Respond.
+
+69
+00:04:54,468 --> 00:04:57,442
+Recover. With people making every decision.

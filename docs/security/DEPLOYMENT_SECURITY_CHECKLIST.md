@@ -1,0 +1,13 @@
+# Deployment security checklist (nothing deployed this phase)
+- [ ] Rotate `GEMINI_API_KEY`, `DEMO_PASSWORD`; never reuse demo accounts in production; delete or disable seeded demo users.
+- [ ] `NEXT_PUBLIC_DEMO_MODE` unset/false in production builds; `AI_PROVIDER` explicit.
+- [ ] Secrets only in the host's secret store; service-role key server-only; `.env.example` placeholders only.
+- [ ] HTTPS only; HSTS reviewed (consider includeSubDomains/preload only after the domain plan is final); CSP verified on the deployed origin.
+- [ ] Platform overwrites client IP header (SEC-AUTH-01); consider shared rate-limit store.
+- [ ] Supabase Auth: Site URL, redirect allow-list, email confirmation, SMTP, leaked-password protection, MFA for government/NGO, session lifetimes.
+- [ ] Apply migrations 0009 and 0010 to the target project with review; run advisors; confirm RLS on all tables; test with real JWTs.
+- [ ] Backups/PITR and restore drill; separate dev/test/prod projects.
+- [ ] Error monitoring and audit-log retention/access policy; alerting on `authz.denied` spikes.
+- [ ] AI: provider data-use terms reviewed; budget alerts; keep rule-based fallback; synthetic-only until approved.
+- [ ] Dependency audit in CI; lockfile committed; secret scanning (Gitleaks) in CI.
+- [ ] Privacy/legal review; incident response contacts.

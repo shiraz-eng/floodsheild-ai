@@ -1,0 +1,38 @@
+# secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# local Claude state
+.claude/settings.local.json
+
+# dependencies / builds (stack-neutral)
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
+.venv/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+
+video/raw/.auth/
+video/raw/tmp-*/
+
+video/_work/
+video/raw/workflow-state.json
+# Heavy generated media (reproducible with video/scripts; the final MP4 and thumbnail in video/final/ stay tracked)
+video/raw/*.webm
+video/audio/
+video/render/
+
+# Throwaway selector-discovery scripts used while recording the demo video
+video/scripts/probe*.mjs

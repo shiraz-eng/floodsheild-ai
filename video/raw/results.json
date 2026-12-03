@@ -1,0 +1,172 @@
+[
+  {
+    "id": "T01-public-homepage",
+    "status": "PASS",
+    "note": "Landing page rendered in real mode; scrolled."
+  },
+  {
+    "id": "T04-citizen-dashboard",
+    "status": "PASS",
+    "note": "Dashboard with official warning and simulated map."
+  },
+  {
+    "id": "T04-citizen-request-submit-track",
+    "status": "PASS",
+    "note": "Requests page after submit: My Requests | Requests appear here only after the server confirmed them. | Rescue assistance | Simulated: Indus corridor, canal bridge, Zone North · 4 people · 3 Dec, 09:15 | SIMULATED DATA | Received | Rescue assistance | Simulated: Indus corridor, canal bridge, Zone North · 4 people · 2 Dec, 19:34"
+  },
+  {
+    "id": "T03-gov-command-center",
+    "status": "PASS",
+    "note": "Command Center rendered with simulated counts and map."
+  },
+  {
+    "id": "T03-gov-verify",
+    "status": "PASS",
+    "note": "Request d75956e1-4539-4372-a187-4bbd12e4e712 verification decision"
+  },
+  {
+    "id": "T03-gov-assign",
+    "status": "PASS",
+    "note": "Rescue assistance | Submitted 3 Dec, 09:15 | Assigned | Verified | SIMULATED DATA | Simulated scenario: water has entered the ground floor; two children and one elderly person need help. | Simulated: Indus corridor, canal bridge, Zone North · 4 people | User-submitted report. Verification and assign"
+  },
+  {
+    "id": "T05-ngo-sees-assignment",
+    "status": "PASS",
+    "note": "NGO assignment list after government assignment"
+  },
+  {
+    "id": "T05-ngo-status-update",
+    "status": "PASS",
+    "note": "Rescue assistance · Zone North (simulated) · 4 people | Priority high · assigned 3 Dec, 09:16 | Completed | Instructions from the coordinator: Simulated: dispatch boat team to the canal bridge, Zone North. | Rescue assistance | Submitted 3 Dec, 09:15 | Resolved | Verified | SIMULATED DATA | Simulate"
+  },
+  {
+    "id": "T06-donor-pledge",
+    "status": "PASS",
+    "note": "Verified needs | Only verified, de-identified needs appear here. A pledge is a commitment, not a payment, and is not counted as delivered until a responder confirms delivery. | Drinking water (simulated) | Assistance planned | SIMULATED DATA | Bottled water for ~200 people | Zone North (simulated) · Required: 100 cases · Pledged (committed): 20 · Delivered (confirmed): 0 | Quantity | Unit | Pledge"
+  },
+  {
+    "id": "X01-status-propagation",
+    "status": "PASS",
+    "note": "My Requests | Requests appear here only after the server confirmed them. | Rescue assistance | Simulated: Indus corridor, canal bridge, Zone North · 4 people · 3 Dec, 09:15 | SIMULATED DATA | Resolved | Rescue assistance | Simulated: Indus corridor, canal bridge, Zone North · 4 people · 2 Dec, 19:34 | SIMULATED DATA | Assigned | Rescue assistance | Simulated: near the canal bridge, Zone North · 14"
+  },
+  {
+    "id": "T08-ai-planner",
+    "status": "PASS",
+    "note": "Three sections + evidence + uncertainty present: true. Mode: rule-based fallback (labelled, not AI)"
+  },
+  {
+    "id": "T09-responsive-mobile",
+    "status": "PASS",
+    "note": "390x844 mobile context rendered dashboard and help form (visual check of frames pending)."
+  },
+  {
+    "id": "T07-map-basics",
+    "status": "PASS",
+    "note": "Basemap attribution + simulated label; layer toggles, zoom, pan, marker popup exercised (citizen dashboard map). Full map workspace (/government/map) fails closed in real mode: migration 0011 not on dev DB."
+  },
+  {
+    "id": "T10-citizen-/government",
+    "status": "PASS",
+    "note": "citizen blocked from government portal: landed at /account/denied?reason=wrong_portal&portal=government; SIMULATED DEMONSTRATION — all data is fictional scenario data, not live flood or emergency information. In a real emerge"
+  },
+  {
+    "id": "T10-citizen-/government/reports",
+    "status": "PASS",
+    "note": "citizen blocked from government reports: landed at /account/denied?reason=wrong_portal&portal=government; SIMULATED DEMONSTRATION — all data is fictional scenario data, not live flood or emergency information. In a real emerge"
+  },
+  {
+    "id": "T10-citizen-/rescue",
+    "status": "PASS",
+    "note": "citizen blocked from rescue portal: landed at /account/denied?reason=wrong_portal&portal=rescue; SIMULATED DEMONSTRATION — all data is fictional scenario data, not live flood or emergency information. In a real emerge"
+  },
+  {
+    "id": "T10-ngo-/government",
+    "status": "PASS",
+    "note": "NGO blocked from government portal: landed at /account/denied?reason=wrong_portal&portal=government; SIMULATED DEMONSTRATION — all data is fictional scenario data, not live flood or emergency information. In a real emerge"
+  },
+  {
+    "id": "T10-ngo-/donor",
+    "status": "PASS",
+    "note": "NGO blocked from donor portal: landed at /account/denied?reason=wrong_portal&portal=donor; SIMULATED DEMONSTRATION — all data is fictional scenario data, not live flood or emergency information. In a real emerge"
+  },
+  {
+    "id": "T10-donor-/government/reports",
+    "status": "PASS",
+    "note": "donor blocked from government reports: landed at /account/denied?reason=wrong_portal&portal=government; SIMULATED DEMONSTRATION — all data is fictional scenario data, not live flood or emergency information. In a real emerge"
+  },
+  {
+    "id": "T10-donor-/rescue",
+    "status": "PASS",
+    "note": "donor blocked from rescue portal: landed at /account/denied?reason=wrong_portal&portal=rescue; SIMULATED DEMONSTRATION — all data is fictional scenario data, not live flood or emergency information. In a real emerge"
+  },
+  {
+    "id": "T02-anon-/citizen",
+    "status": "PASS",
+    "note": "signed-out /citizen -> /login?next=%2Fcitizen"
+  },
+  {
+    "id": "T02-anon-/government",
+    "status": "PASS",
+    "note": "signed-out /government -> /login?next=%2Fgovernment"
+  },
+  {
+    "id": "T02-anon-/rescue",
+    "status": "PASS",
+    "note": "signed-out /rescue -> /login?next=%2Frescue"
+  },
+  {
+    "id": "T02-anon-/donor",
+    "status": "PASS",
+    "note": "signed-out /donor -> /login?next=%2Fdonor"
+  },
+  {
+    "id": "T10-citizen-own-records-only",
+    "status": "PASS",
+    "note": "citizen requests page status 200; lists own requests only (RLS also tested in tests/db)"
+  },
+  {
+    "id": "T03-gov-rescue-page",
+    "status": "FAIL",
+    "note": "/government/rescue in real mode still renders the prototype client store (static RS-00x rows, Create assignment dialog), not real assignments. Real assignment was created from /government/reports/[id]. Not changed."
+  },
+  {
+    "id": "T03-gov-verify-permission",
+    "status": "FAIL",
+    "note": "Initially FAIL: Verify returned \"You do not have permission to do that.\" because ROLE_PERMISSIONS.government lacked help_request:review. User authorized a one-line fix; re-run PASS (see T03-gov-verify)."
+  },
+  {
+    "id": "T09-responsive-tablet",
+    "status": "BLOCKED",
+    "note": "Tablet viewport not recorded or tested in this run."
+  },
+  {
+    "id": "T02-logout",
+    "status": "BLOCKED",
+    "note": "Logout flow not exercised in this run (sign-in used unrecorded contexts)."
+  },
+  {
+    "id": "T04-citizen-shelter-finder",
+    "status": "PASS",
+    "note": "After migration 0011: Shelters | Only verified shelters are listed. Space is shown as available only when the occupancy update is recent; always confirm before travelling. | Simulated School Hall A | Verified | Update is out of date | SIMULATED DATA | Zone North (simulated) | Occup"
+  },
+  {
+    "id": "T07-gis-map-workspace",
+    "status": "PASS",
+    "note": "Real-mode /government/map after migration 0011: search, province (Sindh), district (Shikarpur), boundary layer, layer toggles, marker popup. Popup: none captured"
+  },
+  {
+    "id": "T03-gov-alert-draft",
+    "status": "PASS",
+    "note": "/government/alerts/new renders the draft form in real mode after the client-form fix."
+  },
+  {
+    "id": "T03-gov-alert-publish",
+    "status": "PASS",
+    "note": "Alerts | Drafts are visible to government only. Publishing is a human decision and notifies all approved accounts. | New alert draft | OFFICIAL ALERT | Warning | published | Verified | SIMULATED DATA | SIMULATED: Flood warning for Zone North | Simulated scenario: river levels are rising near the canal bridge. Move to higher ground and follow offici"
+  },
+  {
+    "id": "X02-alert-reaches-citizen",
+    "status": "PASS",
+    "note": "Flood Alerts | Official warnings only: government-published and verified. Expired or withdrawn alerts are not shown. | OFFICIAL ALERT | Warning | published | Verified | SIMULATED DATA | SIMULATED: Flood warning for Zone North | Simulated scenario: river levels are rising near the canal bridge. Move to higher ground and follow official guidance. | Z"
+  }
+]

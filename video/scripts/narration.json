@@ -1,0 +1,84 @@
+[
+ {
+  "n": 1,
+  "dur": 14,
+  "title": "Opening hook",
+  "text": "When floods strike, every second matters. But effective disaster management needs more than information. It needs coordination."
+ },
+ {
+  "n": 2,
+  "dur": 26,
+  "title": "Research and problem validation",
+  "text": "In Pakistan, official sources report twenty million people affected in 2010, thirty three million in 2022, and over six point nine million in 2025. The 2022 assessment separates fourteen point nine billion dollars of damage, fifteen point two billion of losses, and sixteen point three billion of recovery needs. None of these numbers tells a rescue team who needs help first."
+ },
+ {
+  "n": 3,
+  "dur": 18,
+  "title": "Research gap and existing approaches",
+  "text": "Forecasting, satellite mapping and alerting tools already exist. In the sources we read, we did not find an integrated workflow from a citizen request to a verified, human authorized response. That is the gap FloodShield AI explores."
+ },
+ {
+  "n": 4,
+  "dur": 12,
+  "title": "Product reveal",
+  "text": "FloodShield AI. A prototype that connects citizens, government, responders and donors. Pakistan is our demonstration case, not our limit."
+ },
+ {
+  "n": 5,
+  "dur": 30,
+  "title": "Real geographic intelligence",
+  "text": "Every portal shares one real geographic basemap, with boundaries from OCHA and the World Food Programme. Search for a place, filter by province and district, and switch layers on and off. The flood zones and shelters are synthetic, and each is labelled simulated. A marker is never a guarantee of availability."
+ },
+ {
+  "n": 6,
+  "dur": 60,
+  "title": "Warning, citizen request and shelters",
+  "text": "It starts with an official warning. An authorized government user drafts it, confirms their authorization, and publishes it. The citizen sees it in the alerts list, labelled official and kept apart from guidance and user reports. When help is needed, the citizen submits a request, shown as received only after the server confirms it. Verified shelters are listed too, and one whose occupancy update is out of date is clearly marked.",
+  "parts": [
+   {
+    "delay": 0.3,
+    "text": "It starts with an official warning. An authorized government user drafts it, confirms their authorization, and publishes it. The citizen sees it in the alerts list, labelled official and kept apart from guidance and user reports. When help is needed, the citizen submits a request, shown as received only after the server confirms it."
+   },
+   {
+    "delay": 47,
+    "text": "Verified shelters are listed too, and one whose occupancy update is out of date is clearly marked."
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "dur": 32,
+  "title": "Government portal",
+  "text": "In the Government portal, authorized staff review that same request. Verification is a human decision. Once verified, the coordinator chooses a response team, writes instructions, and must explicitly confirm authorization before assigning. Nothing is dispatched automatically."
+ },
+ {
+  "n": 8,
+  "dur": 20,
+  "title": "NGO and rescue portal",
+  "text": "The rescue team sees only its own assignment. It accepts, marks it en route, and then completed. The status flows back to the request, which is now resolved, and the citizen can see it."
+ },
+ {
+  "n": 9,
+  "dur": 16,
+  "title": "Donor portal",
+  "text": "A donor sees only verified, de-identified needs, and pledges twenty cases of drinking water. A pledge is a commitment, not a payment. Delivered stays at zero until a responder confirms delivery."
+ },
+ {
+  "n": 10,
+  "dur": 42,
+  "title": "AI Flood Action Planner",
+  "text": "The AI Flood Action Planner answers three questions: what is happening, what should we do now, and what should we do next. Every suggestion cites evidence records, states its uncertainty, and requires authorized human action. In this recording the AI provider timed out, so a labelled rule-based fallback answered, and the screen says so plainly. It is advisory, never a forecast, and it cannot dispatch anyone."
+ },
+ {
+  "n": 11,
+  "dur": 15,
+  "title": "Technology and verified testing",
+  "text": "Built with Next.js, React, TypeScript and Supabase, with row level security. Recorded results: two hundred forty unit tests, one hundred four database tests and forty four browser tests passed. A full security review and field pilots remain open."
+ },
+ {
+  "n": 12,
+  "dur": 10,
+  "title": "Closing",
+  "text": "One platform. Connected communities. Coordinated response. A more resilient future."
+ }
+]

@@ -1,0 +1,3 @@
+# Map provider configuration
+Environment (public, build-time): `NEXT_PUBLIC_MAP_TILE_URL` (default `https://tile.openstreetmap.org/{z}/{x}/{y}.png`), `NEXT_PUBLIC_MAP_TILE_ATTRIBUTION`. The CSP `img-src` origin is derived from the URL in `next.config.ts`, so changing the provider changes the allowed origin automatically.
+Compliance: keep attribution visible; no bulk/offline tile download; OSM's public servers are for light use. Before real traffic, choose a self-hosted or paid provider (separate approval, ADR). No API key is used or stored. Add these two variables to `.env.example` yourself if desired (the agent does not edit it).

@@ -1,0 +1,317 @@
+[
+  {
+    "portal": "citizen",
+    "name": "01-dashboard",
+    "url": "http://localhost:3100/citizen",
+    "status": 200,
+    "h1": "Your Safety Dashboard",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "02-alerts",
+    "url": "http://localhost:3100/citizen/alerts",
+    "status": 200,
+    "h1": "Flood Alerts",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "03-alert-details",
+    "url": "http://localhost:3100/citizen/alerts/AL-101",
+    "status": 200,
+    "h1": "High Flood Warning",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "04-flood-map",
+    "url": "http://localhost:3100/citizen/map",
+    "status": 200,
+    "h1": "Flood Map",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "05-help-request",
+    "url": "http://localhost:3100/citizen/help",
+    "status": 200,
+    "h1": "Emergency Help Request",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "06-my-requests",
+    "url": "http://localhost:3100/citizen/requests",
+    "status": 200,
+    "h1": "My Requests",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "07-request-details",
+    "url": "http://localhost:3100/citizen/requests/REQ-001",
+    "status": 200,
+    "h1": "REQ-001 · Rescue assistance",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "08-shelter-finder",
+    "url": "http://localhost:3100/citizen/shelters",
+    "status": 200,
+    "h1": "Shelter Finder",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "09-shelter-details",
+    "url": "http://localhost:3100/citizen/shelters/SH-1",
+    "status": 200,
+    "h1": "Riverside Evacuation Center",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "10-safety-guidance",
+    "url": "http://localhost:3100/citizen/guidance",
+    "status": 200,
+    "h1": "Safety Guidance",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "11-ai-planner",
+    "url": "http://localhost:3100/citizen/planner",
+    "status": 200,
+    "h1": "AI Flood Action Planner",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "12-damage-report",
+    "url": "http://localhost:3100/citizen/damage",
+    "status": 200,
+    "h1": "Damage Report",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "13-recovery",
+    "url": "http://localhost:3100/citizen/recovery",
+    "status": 200,
+    "h1": "Recovery Assistance",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "14-offline-queue",
+    "url": "http://localhost:3100/citizen/offline",
+    "status": 200,
+    "h1": "Offline Queue",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "15-notifications",
+    "url": "http://localhost:3100/citizen/notifications",
+    "status": 200,
+    "h1": "Notifications",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "citizen",
+    "name": "16-settings",
+    "url": "http://localhost:3100/citizen/settings",
+    "status": 200,
+    "h1": "Profile & Settings",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "01-command-center",
+    "url": "http://localhost:3100/government",
+    "status": 200,
+    "h1": "Emergency Command Center",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "02-incidents",
+    "url": "http://localhost:3100/government/incidents",
+    "status": 200,
+    "h1": "Incident Management",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "03-incident-details",
+    "url": "http://localhost:3100/government/incidents/INC-004",
+    "status": 200,
+    "h1": "INC-004 · Riverbend Flood Scenario",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "04-alerts",
+    "url": "http://localhost:3100/government/alerts",
+    "status": 200,
+    "h1": "Official Alerts",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "05-create-alert",
+    "url": "http://localhost:3100/government/alerts/new",
+    "status": 200,
+    "h1": "Create & Review Alert",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "06-report-verification",
+    "url": "http://localhost:3100/government/reports",
+    "status": 200,
+    "h1": "Report Verification",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "07-report-details",
+    "url": "http://localhost:3100/government/reports/REQ-004",
+    "status": 200,
+    "h1": "REQ-004 · Rescue assistance",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "08-rescue-coordination",
+    "url": "http://localhost:3100/government/rescue",
+    "status": 200,
+    "h1": "Rescue Coordination",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "09-assignment-details",
+    "url": "http://localhost:3100/government/rescue/RS-001",
+    "status": 200,
+    "h1": "RS-001 · Riverside (Zone A)",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "10-resources",
+    "url": "http://localhost:3100/government/resources",
+    "status": 200,
+    "h1": "Resource Management",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "11-shelters",
+    "url": "http://localhost:3100/government/shelters",
+    "status": 200,
+    "h1": "Shelter Management",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "12-ngo-coordination",
+    "url": "http://localhost:3100/government/ngos",
+    "status": 200,
+    "h1": "NGO Coordination",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "13-relief-distribution",
+    "url": "http://localhost:3100/government/relief",
+    "status": 200,
+    "h1": "Relief Distribution",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "14-recovery",
+    "url": "http://localhost:3100/government/recovery",
+    "status": 200,
+    "h1": "Recovery Management",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "15-ai-planner",
+    "url": "http://localhost:3100/government/planner",
+    "status": 200,
+    "h1": "AI Flood Action Planner",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "16-analytics",
+    "url": "http://localhost:3100/government/analytics",
+    "status": 200,
+    "h1": "Analytics",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "17-audit-logs",
+    "url": "http://localhost:3100/government/audit",
+    "status": 200,
+    "h1": "Audit Logs",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "18-notifications",
+    "url": "http://localhost:3100/government/notifications",
+    "status": 200,
+    "h1": "Notifications",
+    "overflowAt": [],
+    "consoleErrors": []
+  },
+  {
+    "portal": "government",
+    "name": "19-settings",
+    "url": "http://localhost:3100/government/settings",
+    "status": 200,
+    "h1": "Profile & Settings",
+    "overflowAt": [],
+    "consoleErrors": []
+  }
+]
