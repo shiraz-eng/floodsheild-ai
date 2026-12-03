@@ -155,7 +155,7 @@ Maps: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (
 
 ## License
 
-**[UNRESOLVED]** No license has been selected yet. Until the owner adds a `LICENSE` file, all rights are reserved.
+[MIT](LICENSE) for this repository's source code and original documentation. Third-party material keeps its own terms and is not relicensed by this file: map tiles and boundary data (see [Data attribution](#data-attribution)), and the sources cited in the research notes. The logo is a working mark, not a final brand asset ([ADR-0024](docs/DECISIONS.md)).
 
 ## Project docs
 
